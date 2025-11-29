@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+footer {
+  justify-content: space-between;
+  border: solid 1px rgb(37, 38, 42);
+  background-color: rgb(37, 38, 42);
+  width: 100%;
+  display: flex;
+  height: 400px;
+  position: absolute;
+  bottom: 0%;
+}
+footer .left {
+  padding: 50px;
+  height: 100%;
+  width: 35%;
+}
+footer .left .profile {
+  margin-bottom: 30px;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  background-image: url("https://i.pinimg.com/736x/1d/e4/cd/1de4cd8f659188981ffb6f3d1a4f20e6.jpg");
+  background-position: center;
+  background-size: cover;
+}
+footer .left p {
+  width: 450px;
+  color: white;
+  line-height: 25px;
+}
+footer .middle {
+  padding: 50px 90px;
+  width: 35%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+footer .middle .list1 {
+  line-height: 40px;
+  color: white;
+}
+footer .middle .list1 li {
+  font-size: 20px;
+}
+footer .middle .list1 ul {
+  list-style: none;
+}
+footer .middle .list2 {
+  line-height: 40px;
+  color: white;
+}
+footer .middle .list2 li {
+  font-size: 20px;
+}
+footer .middle .list2 ul {
+  list-style: none;
+}
+footer .right {
+  padding: 50px;
+  width: 25%;
+}
+footer .right ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+footer .right ul li .fa-brands {
+  margin-top: 50px;
+  border-radius: 50%;
+  background-color: white;
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+  padding: 15px;
+}
+footer .right h1 {
+  color: white;
+  margin-bottom: 15px;
+}
+footer .right input {
+  border: none;
+  border-bottom: 1px solid white;
+  background-color: transparent;
+  width: 250px;
+  height: 30px;
+  margin-top: 15px;
+}/*# sourceMappingURL=style.css.map */
